@@ -13,7 +13,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip Project
-        run: unzip -o Maktabi_Alriyadi_Ready.zip -x ".github/*"
+        run: unzip -o "*.zip" -x ".github/*"
+
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
